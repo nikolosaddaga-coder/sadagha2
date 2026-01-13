@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: antiquewhite;">
+    <h1 style="color: black;">all about pubg</h1>
+    <img src="pubg.PNG" alt="ლოგო" class="logo">
+    <h2 style="color: black;">PUBG – Game Overview</h2>
+    <p>PUBG (PlayerUnknown’s Battlegrounds) is a popular battle royale game where up to 100 players fight on large maps until only one player or team remains. Players search for weapons, equipment, and vehicles while surviving the shrinking safe zone. PUBG is known for its realistic gunplay, tactical movement, and competitive gameplay.</p>
+    <br><br>
+
+    <h2 style="color: black;">What’s New in the Latest PUBG Update</h2>
+    <p>The newest PUBG update focuses on improving gameplay quality, adding fresh content, and enhancing player experience. Recent updates introduce seasonal themes, new events, updated maps, and improved performance.
+
+        Key highlights of the new update include:
+
+        Improved weapon balance and smoother gunplay
+        Seasonal map changes with new weather and visual effects
+        New skins, outfits, and collaboration content
+        Bug fixes and performance optimizations
+        Better matchmaking and ranked mode adjustments
+
+        These changes keep the game fresh and more enjoyable for both new and experienced players.
+    </p>
+
+    <h2 style="color: black;">Difference Between Old and New PUBG Updates</h2>
+    <p>
+        Older PUBG updates mainly focused on basic gameplay features such as core mechanics, weapon systems, and map stability. Over time, PUBG has evolved significantly.
+
+        <h3 style="color: black;">Old Updates:</h3>
+
+        Fewer maps and limited game modes
+        Basic graphics and animations
+        Less balanced weapons
+        Minimal seasonal content
+
+       <h3 style="color: black;">New Updates:</h3> 
+
+        More detailed maps with dynamic environments
+        Better graphics, animations, and sound effects
+        Balanced weapons for fair competition
+        Seasonal events, themes, and special modes
+        Regular updates and community-driven improvements
+
+        Overall, the new updates make PUBG more realistic, competitive, and engaging than older versions.
+    </p>
+
+    <h2 style="color: black;">Why PUBG Updates Are Important</h2>
+    <p>
+        Regular updates help PUBG stay competitive and enjoyable. They fix bugs, improve security, balance gameplay, and introduce new features that prevent the game from becoming repetitive. Updates also respond to player feedback, ensuring a better gaming experience for everyone.
+    </p>
+
+    <h2 style="color: black;">PUBG Today</h2>
+    <p>Today, PUBG continues to be one of the most popular battle royale games worldwide. With constant updates, new content, and improved performance, PUBG offers intense action, strategic gameplay, and endless replay value.</p>
+
+    <a href="myw1.html">go back</a>
+</body>
+</html>
